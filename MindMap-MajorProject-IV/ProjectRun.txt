@@ -1,0 +1,165 @@
+STEP 1: Install Required Software
+1️⃣ Install Node.js (Version 18 or Above)
+How to Install:
+
+Go to the official website:
+https://nodejs.org
+
+Download the LTS (Long Term Support) version.
+
+Install it using default settings.
+
+After installation, open terminal and verify:
+
+node -v
+npm -v
+
+
+If versions are displayed, Node.js is installed successfully.
+
+2️⃣ Install Python (Version 3.9 or Above)
+How to Install:
+
+Go to:
+https://www.python.org/downloads/
+
+Download Python 3.9 or above.
+
+During installation:
+✔ Check the box “Add Python to PATH”
+
+After installation, verify:
+
+python --version
+If version appears, Python is installed successfully.
+
+3️⃣ Create MongoDB Atlas Account
+How to Create:
+
+Go to:
+https://www.mongodb.com/atlas
+
+Click Try Free
+
+Create account using email.
+
+Create a new cluster (Free tier is enough).
+
+After cluster creation:
+
+Go to Database Access
+
+Create a database user (username + password)
+
+Go to Network Access
+
+Add IP address
+
+Click “Allow Access from Anywhere” (0.0.0.0/0) for testing
+
+Go to Connect → Drivers
+
+Copy the MongoDB connection string
+
+Replace:
+
+<username> with your DB username
+
+<password> with your DB password
+
+This connection string will be placed inside the .env file in backend.
+MONGO_URI=place_your_connection_string
+example-
+MONGO_URI="mongodb+srv://bhaskarameghana2002_db_user:Meghana6773@cluster0.j4ti7xa.mongodb.net/?appName=Cluster0"
+
+
+
+----------------------------------------------------------------------------------------------------------------------
+
+
+STEP 2: Add Google Gemini API Key
+Open Google AI Studio
+
+Go to:
+
+https://aistudio.google.com/
+
+
+Login using your Google account.
+
+Create API Key
+
+Click Get API Key
+
+Click Create API Key
+
+Copy the generated API key
+
+Example format:
+
+AIzaSyDxxxxxxxxxxxxxxxxxxxxx
+
+Add API Key to (.env.local file)
+
+In your .env.local file
+
+GEMINI_API_KEY=your_actual_api_key_here
+
+
+-----------------------------------------------------------------------------------------------------------------------
+
+Step 3
+
+Open the terminal at the main folder and install the requiremnts file
+
+command- 
+cd majorProject
+
+run the command-
+pip install -r requirements.txt
+
+----------------------------------------------------------------------------------------------------------------------
+Step 4
+
+Backend Setup
+
+1. Open backend folder in Command Prompt.
+   cd majorProject
+   cd backend
+
+2. Install dependencies:
+       npm install
+
+3. Start backend:
+       node server.js
+
+You should see:
+       MongoDB connected
+       Server running on port 5000
+
+-----------------------------------------------------------------------------------------------------------------------
+
+Step 5
+
+Setup Frontend
+
+1. Open new Command Prompt, keep backend terminal running only do not disturb it.
+2. Go to frontend folder:
+       cd frontend
+
+3. Install dependencies:
+       npm install
+
+4. Start frontend:
+       npm run dev
+
+Open browser:
+       http://localhost:5173
+
+
+------------------------------------------------------------------------------------------------------------------------
+
+If MongoDB error occurs:
+- Check IP Whitelist
+- Check username/password
+- Check .env file
